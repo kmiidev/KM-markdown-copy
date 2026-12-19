@@ -1,0 +1,13 @@
+{
+  "project": "KM-markdown-copy",
+  "version": "1.0.0",
+  "implementation": "Written and independently reviewed using Claude Opus 5.5",
+  "verification": [
+    {"command": "Python 3.8.20 -S -m unittest discover -s tests -v", "tests": 43, "failures": 0, "errors": 0},
+    {"command": "Python 3.14.9 -S -m unittest discover -s tests", "tests": 43, "failures": 0, "errors": 0}
+  ],
+  "test_scope": ["Markdown conversion and escaping", "GFM tables, tasks and strikethrough", "Rich HTML and readable plain text generation", "Clipboard subprocess arguments and stdin payloads (mocked)", "Sublime command behavior (stubbed)", "Selections and whole-document fallback", "Spaced package imports", "Queued copy ordering"],
+  "native_macos_paste_tested": false,
+  "sublime_gui_tested": false,
+  "limitations": "Tests ran on Linux. macOS textutil, JXA NSPasteboard and actual pasting into destination apps require a manual Mac smoke test. No real clipboard was touched in the automated tests."
+}

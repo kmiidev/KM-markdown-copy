@@ -1,0 +1,4 @@
+[
+    { "caption": "KM-markdown-copy: Copy as HTML", "command": "km_markdown_copy", "args": { "format": "html" } },
+    { "caption": "KM-markdown-copy: Copy as Rich Text", "command": "km_markdown_copy", "args": { "format": "rich" } }
+]
