@@ -1,4 +1,4 @@
-# KM-markdown-copy (Sublime Text 4, macOS)
+# Markdown Copy (Sublime Text 4, macOS)
 
 Copy Markdown from Sublime Text as **HTML source** or as **Rich Text**
 (HTML + RTF + plain text on the macOS pasteboard), intended for pasting
@@ -20,22 +20,21 @@ formatted into apps such as Mail, Pages, Notes or TextEdit.
 
 Either:
 
-1. **Preferences › Browse Packages…**, create a folder `KM-markdown-copy`,
+1. **Preferences › Browse Packages…**, create a folder `markdown-copy`,
    and copy this project's files into it; or
-2. Zip the project contents (files at the zip root) as
-   `KM-markdown-copy.sublime-package` and place it in the
+2. Place the supplied `.sublime-package` file, without unzipping it, in the
    **Installed Packages** folder (Preferences › Browse Packages…, then go up one level).
 
 The package runs on Sublime's Python 3.8 (`.python-version`).
 
 ## Use
 
-Command Palette (⇧⌘P):
+Open the Command Palette (⇧⌘P) and search for either action:
 
-- **KM-markdown-copy: Copy as HTML** — puts the HTML *source code* (a clean
+- **Copy as HTML** — puts the HTML *source code* (a clean
   semantic fragment, no styles; good for WordPress “Code”/HTML editors) on the
   clipboard as plain text. Works on every platform.
-- **KM-markdown-copy: Copy as Rich Text** — macOS only. Puts styled HTML, RTF and
+- **Copy as Rich Text** — macOS only. Puts styled HTML, RTF and
   plain text on the clipboard in one operation, so each app picks the best
   format it understands. On other platforms an error is shown; nothing is
   copied (no silent plain-text fallback).
